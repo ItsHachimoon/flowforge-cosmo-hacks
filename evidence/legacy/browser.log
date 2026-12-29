@@ -1,0 +1,13 @@
+
+> flowforge@3.0.0 qa
+> node qa.mjs
+
+PASS live heatmap layers, reset and seek
+PASS WebGL, booth selection and both route classes
+PASS 2D keyboard placement, undo/redo, move, barrier removal, counter, timeline and comparison
+PASS CSV, clear, malformed import rejection and JSON round trip
+PASS settings, data, demo playback, pause, reset
+PASS objective switch and ranking
+PASS scenarios, guided optimization, budget changes, inspection, apply, baseline, undo/redo, search export, report regeneration and invalid import atomicity
+PASS mobile viewport, edit, demo and optimization down to 320px
+PASS no-WebGL fallback, playback, no page errors or external requests

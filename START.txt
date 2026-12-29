@@ -1,0 +1,26 @@
+FLOWFORGE 4.0  |  Offline festival workspace
+
+1. Extract the archive into a writable folder.
+2. In that folder run python3 launch.py (Windows with Python installed: py launch.py).
+3. Visit http://127.0.0.1:3000/ and press Judge demo.
+4. Stop the launcher with Ctrl+C. For another port use python3 launch.py --port 3100.
+
+The tested entry point uses Python 3 and a modern browser with JavaScript.
+The launcher serves index.html on loopback only. No internet or account is needed.
+Do not rely on a double-clicked file URL. Keep NOTICES.txt with the app.
+
+Projects opens the presets and the original v2 market. Save as makes a named
+festival copy in local browser storage. Export creates a portable project file.
+The autosave slot is per browser profile and origin, including port. Changing
+projects replaces the active slot. Export before clearing your browser data.
+The v2 editor has its original session-only storage and separate export.
+
+Try Projects > Import JSON > examples/festival-replay.json, then Report.
+The app recalculates the experiment locally. Other example files start new plans.
+The market example opens the v2 engine. Use the Festival arrow to return.
+
+Engine/model remains V3. All demand is fictional. This is an educational comparison, not a real-world
+forecast, safety or accessibility certification, or emergency planning tool.
+
+For final QA and limitations: QA_REPORT.md. The independent holdout CSV/JSON
+are in evidence/v4-holdout. They use synthetic data only.

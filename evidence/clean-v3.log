@@ -1,0 +1,109 @@
++ date -u
+Mon Dec 28 00:36:32 UTC 2026
++ node -v
+v24.22.3
++ python3 --version
+Python 3.12.14
++ npm -v
+11.19.1
++ chromium --version
+Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)
++ npm ci
+
+added 21 packages in 3s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
++ npm run build
+
+> flowforge@3.0.0 build
+> tsc && node build.mjs
+
++ cmp dist/index.html ../static3/index.html
++ cmp launch.py ../static3/launch.py
++ cmp dist/NOTICES.txt ../static3/NOTICES.txt
++ curl -fsS http://127.0.0.1:3000/
++ cmp - dist/index.html
++ npm test
+
+> flowforge@3.0.0 test
+> tsx --test tests.ts festival.test.ts
+
+✔ festival footprint, zones and edges (2.043155ms)
+✔ every reachable walk respects endpoints, adjacency, barriers and wider rule (1.678739ms)
+✔ every preset conserves actual heads, heat and queue area at every tick (143.896243ms)
+✔ FIFO dispatch and reverse trip after exact service duration (0.757704ms)
+✔ limits change spatial spillback and downstream movement without changing ticket draws (23.62777ms)
+✔ empty map, zero attendance, unreachable booth, zero-length approach and extremes (17.15027ms)
+✔ wave allocation, separable gates, deterministic prefix and nonidentical seeds (11.704402ms)
+✔ validation, project reconstruction and safe legacy migration (5.278462ms)
+✔ autosave and named copies persist independently, corrupt input rejected (2.769643ms)
+✔ all generated plans respect route set, footprints, slots, paired destinations and spending (169.51796ms)
+✔ repeatable six-run ranking, Pareto screen, sensitivity and custom priority (682.330271ms)
+✔ shortest path without wrapping rows, even at boundaries (2.235557ms)
+✔ one tile throat and blocked access are distinct (0.247454ms)
+✔ sample clearance and changed route (0.823321ms)
+✔ seed replay, distinct seeds, identical cross-layout schedules (24.754752ms)
+✔ one server FIFO with exact service and no idle gap when queued (0.376503ms)
+✔ parallel capacity and summary statistics from independent records (8.560408ms)
+✔ conservation, event ordering, blocked visitors and bounds over many seeds (151.708376ms)
+✔ JSON round trip, malformed, overlapping and out-of-range layouts (1.045708ms)
+✔ walkway accelerates a clear approach (23.601968ms)
+✔ default scenario preserves v1 outcomes and RNG order (0.621464ms)
+✔ heat layers conserve elapsed walking and queue time including unfinished waits (19.845342ms)
+✔ zero demand, saturated slow demand and seed wrap (47.064361ms)
+✔ summary path agrees with full engine for every preset (137.318264ms)
+✔ search respects budgets, placement, reachability and input immutability (64.216192ms)
+✔ repeatable rank, paired tickets and Pareto ties (878.310114ms)
+✔ v1 migration and validated v2 paired replay (1.61151ms)
+✔ switching secondary objective exposes the queue-time tradeoff (411.831752ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3553.244261
++ npm run benchmark
+
+> flowforge@3.0.0 benchmark
+> tsx benchmark.ts
+
+Local Node engine timings in ms. Single observations, no rendering or storage.
+{"scenario":"Campus festival","replayMs":31,"searchMs":516,"plans":38,"runs":228,"original":{"desc":"Keep current plan","cost":0,"missing":6,"worst":59,"left":43.666666666666664,"area":8067.166666666667,"spill":4972.5},"first":{"desc":"Open 3, 6 · Open 16, 6 · +2 Main stage","cost":10,"missing":0,"worst":42,"left":23.833333333333332,"area":7959.5,"spill":4914.666666666667}}
+{"name":"Keep current plan","trials":[[42,240,39,17,7723,4968],[43,240,24,16,3864,1174],[44,240,39,17,6570,4167],[42,300,59,22,11280,7843],[43,300,44,22,7624,4143],[44,300,57,20,11342,7540]]}
+{"name":"Open 3, 6 · Open 16, 6","trials":[[42,240,37,0,11193,8435],[43,240,21,0,6868,3909],[44,240,34,0,9523,6987],[42,300,59,0,15798,12315],[43,300,40,0,11790,8138],[44,300,53,0,14921,10930]]}
+{"name":"Open 3, 6 · Open 16, 6 · +2 Main stage","trials":[[42,240,21,0,7407,4710],[43,240,2,0,3266,919],[44,240,18,0,6158,3774],[42,300,42,0,11954,8519],[43,300,24,0,7752,4164],[44,300,36,0,11220,7402]]}
+{"scenario":"Stage rush","replayMs":16,"searchMs":610,"plans":38,"runs":228,"original":{"desc":"Keep current plan","cost":0,"missing":6,"worst":187,"left":156.16666666666666,"area":27663,"spill":24583.833333333332},"first":{"desc":"Open 3, 6 · Open 16, 6 · +2 Main stage","cost":10,"missing":0,"worst":165,"left":135.83333333333334,"area":33241,"spill":30227.5}}
+{"scenario":"Food fair","replayMs":7,"searchMs":168,"plans":20,"runs":120,"original":{"desc":"Keep current plan","cost":0,"missing":3,"worst":2,"left":1.3333333333333333,"area":2152,"spill":3.5},"first":{"desc":"Open 3, 6 · +1 Nasi lemak · +1 Satay · Pave 3 tiles","cost":12,"missing":0,"worst":0,"left":0,"area":1435,"spill":0}}
+{"scenario":"Packed gates","replayMs":16,"searchMs":650,"plans":38,"runs":228,"original":{"desc":"Keep current plan","cost":0,"missing":6,"worst":261,"left":213.83333333333334,"area":19364.666666666668,"spill":15463.833333333334},"first":{"desc":"Open 3, 6 · Open 16, 6 · +2 Main stage","cost":10,"missing":0,"worst":248,"left":201.16666666666666,"area":26094.833333333332,"spill":22138.666666666668}}
++ npm run festival
+
+> flowforge@3.0.0 festival
+> node festival-qa.mjs
+
+PASS slot edits, 2D keyboard and pointer placement, move, erase, undo/redo, wave validation, playback, seek, reset, autosave, named copies and invalid import
+38 Open 3, 6 · Open 16, 6 · +2 Main stage
+PASS desktop WebGL, focus, camera, tour, worker, analysis and report
+PASS CSV and browser replay regeneration
+PASS 320px workflows, optimizer cancellation, custom costs, priority and budget
+PASS forced fallback, legacy v1/v2 imports, return to festival and no external requests
++ cmp evidence/v3/festival-replay.json ../static3/examples/festival-replay.json
++ npm run qa
+
+> flowforge@3.0.0 qa
+> node qa.mjs
+
+PASS live heatmap layers, reset and seek
+PASS WebGL, booth selection and both route classes
+PASS 2D keyboard placement, undo/redo, move, barrier removal, counter, timeline and comparison
+PASS CSV, clear, malformed import rejection and JSON round trip
+PASS settings, data, demo playback, pause, reset
+PASS objective switch and ranking
+PASS scenarios, guided optimization, budget changes, inspection, apply, baseline, undo/redo, search export, report regeneration and invalid import atomicity
+PASS mobile viewport, edit, demo and optimization down to 320px
+PASS no-WebGL fallback, playback, no page errors or external requests
++ echo PASS
+PASS

@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "moduleResolution": "Bundler",
+    "module": "ESNext",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": [
+    "src",
+    "tests.ts",
+    "festival.test.ts",
+    "benchmark.ts", "fixtures.ts",
+    "report.ts"
+  ]
+}

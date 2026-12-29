@@ -1,0 +1,36 @@
+✔ festival footprint, zones and edges (1.928776ms)
+✔ every reachable walk respects endpoints, adjacency, barriers and wider rule (1.502071ms)
+✔ every preset conserves actual heads, heat and queue area at every tick (125.752526ms)
+✔ FIFO dispatch and reverse trip after exact service duration (0.790095ms)
+✔ limits change spatial spillback and downstream movement without changing ticket draws (15.944018ms)
+✔ empty map, zero attendance, unreachable booth, zero-length approach and extremes (11.530925ms)
+✔ wave allocation, separable gates, deterministic prefix and nonidentical seeds (8.918595ms)
+✔ validation, project reconstruction and safe legacy migration (4.506965ms)
+✔ autosave and named copies persist independently, corrupt input rejected (2.499699ms)
+✔ all generated plans respect route set, footprints, slots, paired destinations and spending (139.621631ms)
+✔ repeatable six-run ranking, Pareto screen, sensitivity and custom priority (499.938949ms)
+✔ shortest path without wrapping rows, even at boundaries (1.05818ms)
+✔ one tile throat and blocked access are distinct (0.142035ms)
+✔ sample clearance and changed route (0.198851ms)
+✔ seed replay, distinct seeds, identical cross-layout schedules (18.748168ms)
+✔ one server FIFO with exact service and no idle gap when queued (0.278641ms)
+✔ parallel capacity and summary statistics from independent records (8.566303ms)
+✔ conservation, event ordering, blocked visitors and bounds over many seeds (83.002992ms)
+✔ JSON round trip, malformed, overlapping and out-of-range layouts (0.930277ms)
+✔ walkway accelerates a clear approach (17.339497ms)
+✔ default scenario preserves v1 outcomes and RNG order (0.658235ms)
+✔ heat layers conserve elapsed walking and queue time including unfinished waits (19.695991ms)
+✔ zero demand, saturated slow demand and seed wrap (16.323352ms)
+✔ summary path agrees with full engine for every preset (89.277739ms)
+✔ search respects budgets, placement, reachability and input immutability (196.01873ms)
+✔ repeatable rank, paired tickets and Pareto ties (584.73325ms)
+✔ v1 migration and validated v2 paired replay (1.134426ms)
+✔ switching secondary objective exposes the queue-time tradeoff (298.476177ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1510.026387

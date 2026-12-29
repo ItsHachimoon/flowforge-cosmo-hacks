@@ -1,0 +1,36 @@
+{
+  "name": "flowforge",
+  "version": "4.0.0",
+  "description": "Local festival planning and visitor-flow workspace",
+  "scripts": {
+    "test": "tsx --test tests.ts festival.test.ts",
+    "build": "tsc && node build.mjs",
+    "start": "python3 launch.py",
+    "qa": "node qa.mjs",
+    "report": "tsx report.ts",
+    "festival": "node festival-qa.mjs",
+    "benchmark": "tsx benchmark.ts",
+    "check": "npm run build && npm test && npm run festival && npm run qa"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^6.0.1",
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "lucide": "^0.468.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.180.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "5.9"
+  },
+  "private": "true"
+}

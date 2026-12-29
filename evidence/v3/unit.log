@@ -1,0 +1,40 @@
+
+> flowforge@3.0.0 test
+> tsx --test tests.ts festival.test.ts
+
+✔ festival footprint, zones and edges (3.078667ms)
+✔ every reachable walk respects endpoints, adjacency, barriers and wider rule (2.392298ms)
+✔ every preset conserves actual heads, heat and queue area at every tick (179.666862ms)
+✔ FIFO dispatch and reverse trip after exact service duration (1.017527ms)
+✔ limits change spatial spillback and downstream movement without changing ticket draws (24.15197ms)
+✔ empty map, zero attendance, unreachable booth, zero-length approach and extremes (19.898815ms)
+✔ wave allocation, separable gates, deterministic prefix and nonidentical seeds (12.890477ms)
+✔ validation, project reconstruction and safe legacy migration (6.183645ms)
+✔ autosave and named copies persist independently, corrupt input rejected (2.498114ms)
+✔ all generated plans respect route set, footprints, slots, paired destinations and spending (203.523156ms)
+✔ repeatable six-run ranking, Pareto screen, sensitivity and custom priority (711.586459ms)
+✔ shortest path without wrapping rows, even at boundaries (2.241867ms)
+✔ one tile throat and blocked access are distinct (0.275595ms)
+✔ sample clearance and changed route (0.457653ms)
+✔ seed replay, distinct seeds, identical cross-layout schedules (26.938388ms)
+✔ one server FIFO with exact service and no idle gap when queued (0.390655ms)
+✔ parallel capacity and summary statistics from independent records (10.392164ms)
+✔ conservation, event ordering, blocked visitors and bounds over many seeds (144.90297ms)
+✔ JSON round trip, malformed, overlapping and out-of-range layouts (2.212654ms)
+✔ walkway accelerates a clear approach (19.624702ms)
+✔ default scenario preserves v1 outcomes and RNG order (0.80899ms)
+✔ heat layers conserve elapsed walking and queue time including unfinished waits (19.548549ms)
+✔ zero demand, saturated slow demand and seed wrap (26.729651ms)
+✔ summary path agrees with full engine for every preset (143.247749ms)
+✔ search respects budgets, placement, reachability and input immutability (46.983269ms)
+✔ repeatable rank, paired tickets and Pareto ties (913.724536ms)
+✔ v1 migration and validated v2 paired replay (1.614184ms)
+✔ switching secondary objective exposes the queue-time tradeoff (478.790038ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3627.730521

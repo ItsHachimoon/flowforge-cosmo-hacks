@@ -1,0 +1,72 @@
+[
+  {
+    "name": "desktop typography + no overflow",
+    "pass": true,
+    "detail": {
+      "title": "FLOWFORGE 4 · Synthetic event lab",
+      "body": "Manrope, sans-serif",
+      "loaded": [
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "Plex",
+          "status": "loaded"
+        },
+        {
+          "family": "Fraunces",
+          "status": "unloaded"
+        },
+        {
+          "family": "Bricolage Grotesque",
+          "status": "loaded"
+        },
+        {
+          "family": "Instrument Serif",
+          "status": "loaded"
+        }
+      ],
+      "width": 1440,
+      "scroll": 1440
+    }
+  },
+  {
+    "name": "portable JSON export",
+    "pass": true,
+    "detail": {
+      "items": 216,
+      "people": 240
+    }
+  },
+  {
+    "name": "keyboard edit and undo",
+    "pass": true,
+    "detail": 217
+  },
+  {
+    "name": "judge optimizer 38 plans",
+    "pass": true,
+    "detail": {
+      "top": "Open 3, 6 · Open 16, 6 · +2 Main stage"
+    }
+  },
+  {
+    "name": "report verifies benchmark",
+    "pass": true,
+    "detail": {
+      "current": 219,
+      "baseline": 201
+    }
+  },
+  {
+    "name": "mobile 390px no overflow",
+    "pass": true,
+    "detail": true
+  },
+  {
+    "name": "no JavaScript errors or external requests",
+    "pass": true,
+    "detail": []
+  }
+]

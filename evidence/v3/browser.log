@@ -1,0 +1,6 @@
+PASS slot edits, 2D keyboard and pointer placement, move, erase, undo/redo, wave validation, playback, seek, reset, autosave, named copies and invalid import
+38 Open 3, 6 · Open 16, 6 · +2 Main stage
+PASS desktop WebGL, focus, camera, tour, worker, analysis and report
+PASS CSV and browser replay regeneration
+PASS 320px workflows, optimizer cancellation, custom costs, priority and budget
+PASS forced fallback, legacy v1/v2 imports, return to festival and no external requests

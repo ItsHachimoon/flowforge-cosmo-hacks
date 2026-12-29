@@ -1,0 +1,3056 @@
+{
+  "version": 3,
+  "model": "3.0.0",
+  "name": "Packed gates",
+  "layout": {
+    "items": [
+      {
+        "k": "Stage",
+        "p": 82,
+        "id": 1,
+        "name": "Main stage",
+        "slots": 6
+      },
+      {
+        "k": "Booth",
+        "p": 105,
+        "id": 2,
+        "name": "Nasi lemak",
+        "slots": 1
+      },
+      {
+        "k": "Booth",
+        "p": 110,
+        "id": 3,
+        "name": "Kuih",
+        "slots": 1
+      },
+      {
+        "k": "Booth",
+        "p": 309,
+        "id": 4,
+        "name": "Satay",
+        "slots": 1
+      },
+      {
+        "k": "Booth",
+        "p": 314,
+        "id": 5,
+        "name": "Kopi",
+        "slots": 1
+      },
+      {
+        "k": "Booth",
+        "p": 161,
+        "id": 6,
+        "name": "Batik",
+        "slots": 1
+      },
+      {
+        "k": "Booth",
+        "p": 165,
+        "id": 7,
+        "name": "Print studio",
+        "slots": 1
+      },
+      {
+        "k": "Booth",
+        "p": 365,
+        "id": 8,
+        "name": "Crafts",
+        "slots": 1
+      },
+      {
+        "k": "Water",
+        "p": 553,
+        "id": 9,
+        "name": "Water west",
+        "slots": 2
+      },
+      {
+        "k": "Water",
+        "p": 567,
+        "id": 10,
+        "name": "Water east",
+        "slots": 2
+      },
+      {
+        "k": "Help",
+        "p": 733,
+        "id": 11,
+        "name": "Info desk",
+        "slots": 1
+      },
+      {
+        "k": "Rest",
+        "p": 582,
+        "id": 12,
+        "name": "Shade garden",
+        "slots": 5
+      },
+      {
+        "k": "Rest",
+        "p": 538,
+        "id": 13,
+        "name": "Quiet tent",
+        "slots": 4
+      },
+      {
+        "k": "Entry",
+        "p": 866,
+        "id": 14,
+        "name": "South gate",
+        "slots": 0
+      },
+      {
+        "k": "Entry",
+        "p": 442,
+        "id": 15,
+        "name": "West gate",
+        "slots": 0
+      },
+      {
+        "k": "Entry",
+        "p": 475,
+        "id": 16,
+        "name": "East gate",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 172,
+        "id": 17,
+        "name": "Barrier 17",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 174,
+        "id": 18,
+        "name": "Barrier 18",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 185,
+        "id": 19,
+        "name": "Barrier 19",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 187,
+        "id": 20,
+        "name": "Barrier 20",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 863,
+        "id": 21,
+        "name": "Barrier 21",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 864,
+        "id": 22,
+        "name": "Barrier 22",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 868,
+        "id": 23,
+        "name": "Barrier 23",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 869,
+        "id": 24,
+        "name": "Barrier 24",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 239,
+        "id": 25,
+        "name": "Barrier 25",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 273,
+        "id": 26,
+        "name": "Barrier 26",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 643,
+        "id": 27,
+        "name": "Barrier 27",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 677,
+        "id": 28,
+        "name": "Barrier 28",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 285,
+        "id": 29,
+        "name": "Bench 29",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 353,
+        "id": 30,
+        "name": "Bench 30",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 287,
+        "id": 31,
+        "name": "Bench 31",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 355,
+        "id": 32,
+        "name": "Bench 32",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 290,
+        "id": 33,
+        "name": "Bench 33",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 358,
+        "id": 34,
+        "name": "Bench 34",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 292,
+        "id": 35,
+        "name": "Bench 35",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 360,
+        "id": 36,
+        "name": "Bench 36",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 717,
+        "id": 37,
+        "name": "Bench 37",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 720,
+        "id": 38,
+        "name": "Bench 38",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 723,
+        "id": 39,
+        "name": "Bench 39",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 738,
+        "id": 40,
+        "name": "Bench 40",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 741,
+        "id": 41,
+        "name": "Bench 41",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 744,
+        "id": 42,
+        "name": "Bench 42",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 35,
+        "id": 43,
+        "name": "Tree 43",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 4,
+        "id": 44,
+        "name": "Tree 44",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 41,
+        "id": 45,
+        "name": "Tree 45",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 45,
+        "id": 46,
+        "name": "Tree 46",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 148,
+        "id": 47,
+        "name": "Tree 47",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 123,
+        "id": 48,
+        "name": "Tree 48",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 23,
+        "id": 49,
+        "name": "Tree 49",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 62,
+        "id": 50,
+        "name": "Tree 50",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 100,
+        "id": 51,
+        "name": "Tree 51",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 341,
+        "id": 52,
+        "name": "Tree 52",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 244,
+        "id": 53,
+        "name": "Tree 53",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 283,
+        "id": 54,
+        "name": "Tree 54",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 294,
+        "id": 55,
+        "name": "Tree 55",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 300,
+        "id": 56,
+        "name": "Tree 56",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 372,
+        "id": 57,
+        "name": "Tree 57",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 545,
+        "id": 58,
+        "name": "Tree 58",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 614,
+        "id": 59,
+        "name": "Tree 59",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 687,
+        "id": 60,
+        "name": "Tree 60",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 590,
+        "id": 61,
+        "name": "Tree 61",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 599,
+        "id": 62,
+        "name": "Tree 62",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 604,
+        "id": 63,
+        "name": "Tree 63",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 542,
+        "id": 64,
+        "name": "Tree 64",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 783,
+        "id": 65,
+        "name": "Tree 65",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 792,
+        "id": 66,
+        "name": "Tree 66",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 804,
+        "id": 67,
+        "name": "Tree 67",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 779,
+        "id": 68,
+        "name": "Tree 68",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 819,
+        "id": 69,
+        "name": "Tree 69",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 822,
+        "id": 70,
+        "name": "Tree 70",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 825,
+        "id": 71,
+        "name": "Tree 71",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 840,
+        "id": 72,
+        "name": "Tree 72",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 843,
+        "id": 73,
+        "name": "Tree 73",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 846,
+        "id": 74,
+        "name": "Tree 74",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 108,
+        "id": 75,
+        "name": "Path 75",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 125,
+        "id": 76,
+        "name": "Path 76",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 142,
+        "id": 77,
+        "name": "Path 77",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 159,
+        "id": 78,
+        "name": "Path 78",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 176,
+        "id": 79,
+        "name": "Path 79",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 193,
+        "id": 80,
+        "name": "Path 80",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 210,
+        "id": 81,
+        "name": "Path 81",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 220,
+        "id": 82,
+        "name": "Path 82",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 227,
+        "id": 83,
+        "name": "Path 83",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 254,
+        "id": 84,
+        "name": "Path 84",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 261,
+        "id": 85,
+        "name": "Path 85",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 278,
+        "id": 86,
+        "name": "Path 86",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 288,
+        "id": 87,
+        "name": "Path 87",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 295,
+        "id": 88,
+        "name": "Path 88",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 312,
+        "id": 89,
+        "name": "Path 89",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 322,
+        "id": 90,
+        "name": "Path 90",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 329,
+        "id": 91,
+        "name": "Path 91",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 346,
+        "id": 92,
+        "name": "Path 92",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 356,
+        "id": 93,
+        "name": "Path 93",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 363,
+        "id": 94,
+        "name": "Path 94",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 380,
+        "id": 95,
+        "name": "Path 95",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 390,
+        "id": 96,
+        "name": "Path 96",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 391,
+        "id": 97,
+        "name": "Path 97",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 397,
+        "id": 98,
+        "name": "Path 98",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 414,
+        "id": 99,
+        "name": "Path 99",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 424,
+        "id": 100,
+        "name": "Path 100",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 425,
+        "id": 101,
+        "name": "Path 101",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 431,
+        "id": 102,
+        "name": "Path 102",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 443,
+        "id": 103,
+        "name": "Path 103",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 444,
+        "id": 104,
+        "name": "Path 104",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 445,
+        "id": 105,
+        "name": "Path 105",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 446,
+        "id": 106,
+        "name": "Path 106",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 447,
+        "id": 107,
+        "name": "Path 107",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 448,
+        "id": 108,
+        "name": "Path 108",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 449,
+        "id": 109,
+        "name": "Path 109",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 450,
+        "id": 110,
+        "name": "Path 110",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 451,
+        "id": 111,
+        "name": "Path 111",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 452,
+        "id": 112,
+        "name": "Path 112",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 453,
+        "id": 113,
+        "name": "Path 113",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 454,
+        "id": 114,
+        "name": "Path 114",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 455,
+        "id": 115,
+        "name": "Path 115",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 456,
+        "id": 116,
+        "name": "Path 116",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 457,
+        "id": 117,
+        "name": "Path 117",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 458,
+        "id": 118,
+        "name": "Path 118",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 459,
+        "id": 119,
+        "name": "Path 119",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 460,
+        "id": 120,
+        "name": "Path 120",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 461,
+        "id": 121,
+        "name": "Path 121",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 462,
+        "id": 122,
+        "name": "Path 122",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 463,
+        "id": 123,
+        "name": "Path 123",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 464,
+        "id": 124,
+        "name": "Path 124",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 465,
+        "id": 125,
+        "name": "Path 125",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 466,
+        "id": 126,
+        "name": "Path 126",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 467,
+        "id": 127,
+        "name": "Path 127",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 468,
+        "id": 128,
+        "name": "Path 128",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 469,
+        "id": 129,
+        "name": "Path 129",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 470,
+        "id": 130,
+        "name": "Path 130",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 471,
+        "id": 131,
+        "name": "Path 131",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 472,
+        "id": 132,
+        "name": "Path 132",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 473,
+        "id": 133,
+        "name": "Path 133",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 474,
+        "id": 134,
+        "name": "Path 134",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 476,
+        "id": 135,
+        "name": "Path 135",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 477,
+        "id": 136,
+        "name": "Path 136",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 478,
+        "id": 137,
+        "name": "Path 137",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 479,
+        "id": 138,
+        "name": "Path 138",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 480,
+        "id": 139,
+        "name": "Path 139",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 481,
+        "id": 140,
+        "name": "Path 140",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 482,
+        "id": 141,
+        "name": "Path 141",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 483,
+        "id": 142,
+        "name": "Path 142",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 484,
+        "id": 143,
+        "name": "Path 143",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 485,
+        "id": 144,
+        "name": "Path 144",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 486,
+        "id": 145,
+        "name": "Path 145",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 487,
+        "id": 146,
+        "name": "Path 146",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 488,
+        "id": 147,
+        "name": "Path 147",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 489,
+        "id": 148,
+        "name": "Path 148",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 490,
+        "id": 149,
+        "name": "Path 149",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 491,
+        "id": 150,
+        "name": "Path 150",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 492,
+        "id": 151,
+        "name": "Path 151",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 493,
+        "id": 152,
+        "name": "Path 152",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 494,
+        "id": 153,
+        "name": "Path 153",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 495,
+        "id": 154,
+        "name": "Path 154",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 496,
+        "id": 155,
+        "name": "Path 155",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 497,
+        "id": 156,
+        "name": "Path 156",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 498,
+        "id": 157,
+        "name": "Path 157",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 499,
+        "id": 158,
+        "name": "Path 158",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 500,
+        "id": 159,
+        "name": "Path 159",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 501,
+        "id": 160,
+        "name": "Path 160",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 502,
+        "id": 161,
+        "name": "Path 161",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 503,
+        "id": 162,
+        "name": "Path 162",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 504,
+        "id": 163,
+        "name": "Path 163",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 505,
+        "id": 164,
+        "name": "Path 164",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 506,
+        "id": 165,
+        "name": "Path 165",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 507,
+        "id": 166,
+        "name": "Path 166",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 508,
+        "id": 167,
+        "name": "Path 167",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 509,
+        "id": 168,
+        "name": "Path 168",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 516,
+        "id": 169,
+        "name": "Path 169",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 526,
+        "id": 170,
+        "name": "Path 170",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 527,
+        "id": 171,
+        "name": "Path 171",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 533,
+        "id": 172,
+        "name": "Path 172",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 550,
+        "id": 173,
+        "name": "Path 173",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 560,
+        "id": 174,
+        "name": "Path 174",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 561,
+        "id": 175,
+        "name": "Path 175",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 594,
+        "id": 176,
+        "name": "Path 176",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 595,
+        "id": 177,
+        "name": "Path 177",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 601,
+        "id": 178,
+        "name": "Path 178",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 628,
+        "id": 179,
+        "name": "Path 179",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 629,
+        "id": 180,
+        "name": "Path 180",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 635,
+        "id": 181,
+        "name": "Path 181",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 651,
+        "id": 182,
+        "name": "Path 182",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 652,
+        "id": 183,
+        "name": "Path 183",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 653,
+        "id": 184,
+        "name": "Path 184",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 654,
+        "id": 185,
+        "name": "Path 185",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 655,
+        "id": 186,
+        "name": "Path 186",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 656,
+        "id": 187,
+        "name": "Path 187",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 657,
+        "id": 188,
+        "name": "Path 188",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 658,
+        "id": 189,
+        "name": "Path 189",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 659,
+        "id": 190,
+        "name": "Path 190",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 660,
+        "id": 191,
+        "name": "Path 191",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 661,
+        "id": 192,
+        "name": "Path 192",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 662,
+        "id": 193,
+        "name": "Path 193",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 663,
+        "id": 194,
+        "name": "Path 194",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 664,
+        "id": 195,
+        "name": "Path 195",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 665,
+        "id": 196,
+        "name": "Path 196",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 666,
+        "id": 197,
+        "name": "Path 197",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 667,
+        "id": 198,
+        "name": "Path 198",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 668,
+        "id": 199,
+        "name": "Path 199",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 669,
+        "id": 200,
+        "name": "Path 200",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 670,
+        "id": 201,
+        "name": "Path 201",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 671,
+        "id": 202,
+        "name": "Path 202",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 672,
+        "id": 203,
+        "name": "Path 203",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 673,
+        "id": 204,
+        "name": "Path 204",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 674,
+        "id": 205,
+        "name": "Path 205",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 696,
+        "id": 206,
+        "name": "Path 206",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 697,
+        "id": 207,
+        "name": "Path 207",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 730,
+        "id": 208,
+        "name": "Path 208",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 731,
+        "id": 209,
+        "name": "Path 209",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 764,
+        "id": 210,
+        "name": "Path 210",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 765,
+        "id": 211,
+        "name": "Path 211",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 798,
+        "id": 212,
+        "name": "Path 212",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 799,
+        "id": 213,
+        "name": "Path 213",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 832,
+        "id": 214,
+        "name": "Path 214",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 833,
+        "id": 215,
+        "name": "Path 215",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 867,
+        "id": 216,
+        "name": "Path 216",
+        "slots": 0
+      }
+    ]
+  },
+  "baseline": {
+    "items": [
+      {
+        "k": "Stage",
+        "p": 82,
+        "id": 1,
+        "name": "Main stage",
+        "slots": 6
+      },
+      {
+        "k": "Booth",
+        "p": 105,
+        "id": 2,
+        "name": "Nasi lemak",
+        "slots": 1
+      },
+      {
+        "k": "Booth",
+        "p": 110,
+        "id": 3,
+        "name": "Kuih",
+        "slots": 1
+      },
+      {
+        "k": "Booth",
+        "p": 309,
+        "id": 4,
+        "name": "Satay",
+        "slots": 1
+      },
+      {
+        "k": "Booth",
+        "p": 314,
+        "id": 5,
+        "name": "Kopi",
+        "slots": 1
+      },
+      {
+        "k": "Booth",
+        "p": 161,
+        "id": 6,
+        "name": "Batik",
+        "slots": 1
+      },
+      {
+        "k": "Booth",
+        "p": 165,
+        "id": 7,
+        "name": "Print studio",
+        "slots": 1
+      },
+      {
+        "k": "Booth",
+        "p": 365,
+        "id": 8,
+        "name": "Crafts",
+        "slots": 1
+      },
+      {
+        "k": "Water",
+        "p": 553,
+        "id": 9,
+        "name": "Water west",
+        "slots": 2
+      },
+      {
+        "k": "Water",
+        "p": 567,
+        "id": 10,
+        "name": "Water east",
+        "slots": 2
+      },
+      {
+        "k": "Help",
+        "p": 733,
+        "id": 11,
+        "name": "Info desk",
+        "slots": 1
+      },
+      {
+        "k": "Rest",
+        "p": 582,
+        "id": 12,
+        "name": "Shade garden",
+        "slots": 5
+      },
+      {
+        "k": "Rest",
+        "p": 538,
+        "id": 13,
+        "name": "Quiet tent",
+        "slots": 4
+      },
+      {
+        "k": "Entry",
+        "p": 866,
+        "id": 14,
+        "name": "South gate",
+        "slots": 0
+      },
+      {
+        "k": "Entry",
+        "p": 442,
+        "id": 15,
+        "name": "West gate",
+        "slots": 0
+      },
+      {
+        "k": "Entry",
+        "p": 475,
+        "id": 16,
+        "name": "East gate",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 172,
+        "id": 17,
+        "name": "Barrier 17",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 174,
+        "id": 18,
+        "name": "Barrier 18",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 185,
+        "id": 19,
+        "name": "Barrier 19",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 187,
+        "id": 20,
+        "name": "Barrier 20",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 863,
+        "id": 21,
+        "name": "Barrier 21",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 864,
+        "id": 22,
+        "name": "Barrier 22",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 868,
+        "id": 23,
+        "name": "Barrier 23",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 869,
+        "id": 24,
+        "name": "Barrier 24",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 239,
+        "id": 25,
+        "name": "Barrier 25",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 273,
+        "id": 26,
+        "name": "Barrier 26",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 643,
+        "id": 27,
+        "name": "Barrier 27",
+        "slots": 0
+      },
+      {
+        "k": "Fence",
+        "p": 677,
+        "id": 28,
+        "name": "Barrier 28",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 285,
+        "id": 29,
+        "name": "Bench 29",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 353,
+        "id": 30,
+        "name": "Bench 30",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 287,
+        "id": 31,
+        "name": "Bench 31",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 355,
+        "id": 32,
+        "name": "Bench 32",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 290,
+        "id": 33,
+        "name": "Bench 33",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 358,
+        "id": 34,
+        "name": "Bench 34",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 292,
+        "id": 35,
+        "name": "Bench 35",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 360,
+        "id": 36,
+        "name": "Bench 36",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 717,
+        "id": 37,
+        "name": "Bench 37",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 720,
+        "id": 38,
+        "name": "Bench 38",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 723,
+        "id": 39,
+        "name": "Bench 39",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 738,
+        "id": 40,
+        "name": "Bench 40",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 741,
+        "id": 41,
+        "name": "Bench 41",
+        "slots": 0
+      },
+      {
+        "k": "Bench",
+        "p": 744,
+        "id": 42,
+        "name": "Bench 42",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 35,
+        "id": 43,
+        "name": "Tree 43",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 4,
+        "id": 44,
+        "name": "Tree 44",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 41,
+        "id": 45,
+        "name": "Tree 45",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 45,
+        "id": 46,
+        "name": "Tree 46",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 148,
+        "id": 47,
+        "name": "Tree 47",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 123,
+        "id": 48,
+        "name": "Tree 48",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 23,
+        "id": 49,
+        "name": "Tree 49",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 62,
+        "id": 50,
+        "name": "Tree 50",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 100,
+        "id": 51,
+        "name": "Tree 51",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 341,
+        "id": 52,
+        "name": "Tree 52",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 244,
+        "id": 53,
+        "name": "Tree 53",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 283,
+        "id": 54,
+        "name": "Tree 54",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 294,
+        "id": 55,
+        "name": "Tree 55",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 300,
+        "id": 56,
+        "name": "Tree 56",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 372,
+        "id": 57,
+        "name": "Tree 57",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 545,
+        "id": 58,
+        "name": "Tree 58",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 614,
+        "id": 59,
+        "name": "Tree 59",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 687,
+        "id": 60,
+        "name": "Tree 60",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 590,
+        "id": 61,
+        "name": "Tree 61",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 599,
+        "id": 62,
+        "name": "Tree 62",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 604,
+        "id": 63,
+        "name": "Tree 63",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 542,
+        "id": 64,
+        "name": "Tree 64",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 783,
+        "id": 65,
+        "name": "Tree 65",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 792,
+        "id": 66,
+        "name": "Tree 66",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 804,
+        "id": 67,
+        "name": "Tree 67",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 779,
+        "id": 68,
+        "name": "Tree 68",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 819,
+        "id": 69,
+        "name": "Tree 69",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 822,
+        "id": 70,
+        "name": "Tree 70",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 825,
+        "id": 71,
+        "name": "Tree 71",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 840,
+        "id": 72,
+        "name": "Tree 72",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 843,
+        "id": 73,
+        "name": "Tree 73",
+        "slots": 0
+      },
+      {
+        "k": "Tree",
+        "p": 846,
+        "id": 74,
+        "name": "Tree 74",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 108,
+        "id": 75,
+        "name": "Path 75",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 125,
+        "id": 76,
+        "name": "Path 76",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 142,
+        "id": 77,
+        "name": "Path 77",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 159,
+        "id": 78,
+        "name": "Path 78",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 176,
+        "id": 79,
+        "name": "Path 79",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 193,
+        "id": 80,
+        "name": "Path 80",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 210,
+        "id": 81,
+        "name": "Path 81",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 220,
+        "id": 82,
+        "name": "Path 82",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 227,
+        "id": 83,
+        "name": "Path 83",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 254,
+        "id": 84,
+        "name": "Path 84",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 261,
+        "id": 85,
+        "name": "Path 85",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 278,
+        "id": 86,
+        "name": "Path 86",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 288,
+        "id": 87,
+        "name": "Path 87",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 295,
+        "id": 88,
+        "name": "Path 88",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 312,
+        "id": 89,
+        "name": "Path 89",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 322,
+        "id": 90,
+        "name": "Path 90",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 329,
+        "id": 91,
+        "name": "Path 91",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 346,
+        "id": 92,
+        "name": "Path 92",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 356,
+        "id": 93,
+        "name": "Path 93",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 363,
+        "id": 94,
+        "name": "Path 94",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 380,
+        "id": 95,
+        "name": "Path 95",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 390,
+        "id": 96,
+        "name": "Path 96",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 391,
+        "id": 97,
+        "name": "Path 97",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 397,
+        "id": 98,
+        "name": "Path 98",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 414,
+        "id": 99,
+        "name": "Path 99",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 424,
+        "id": 100,
+        "name": "Path 100",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 425,
+        "id": 101,
+        "name": "Path 101",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 431,
+        "id": 102,
+        "name": "Path 102",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 443,
+        "id": 103,
+        "name": "Path 103",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 444,
+        "id": 104,
+        "name": "Path 104",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 445,
+        "id": 105,
+        "name": "Path 105",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 446,
+        "id": 106,
+        "name": "Path 106",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 447,
+        "id": 107,
+        "name": "Path 107",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 448,
+        "id": 108,
+        "name": "Path 108",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 449,
+        "id": 109,
+        "name": "Path 109",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 450,
+        "id": 110,
+        "name": "Path 110",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 451,
+        "id": 111,
+        "name": "Path 111",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 452,
+        "id": 112,
+        "name": "Path 112",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 453,
+        "id": 113,
+        "name": "Path 113",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 454,
+        "id": 114,
+        "name": "Path 114",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 455,
+        "id": 115,
+        "name": "Path 115",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 456,
+        "id": 116,
+        "name": "Path 116",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 457,
+        "id": 117,
+        "name": "Path 117",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 458,
+        "id": 118,
+        "name": "Path 118",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 459,
+        "id": 119,
+        "name": "Path 119",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 460,
+        "id": 120,
+        "name": "Path 120",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 461,
+        "id": 121,
+        "name": "Path 121",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 462,
+        "id": 122,
+        "name": "Path 122",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 463,
+        "id": 123,
+        "name": "Path 123",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 464,
+        "id": 124,
+        "name": "Path 124",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 465,
+        "id": 125,
+        "name": "Path 125",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 466,
+        "id": 126,
+        "name": "Path 126",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 467,
+        "id": 127,
+        "name": "Path 127",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 468,
+        "id": 128,
+        "name": "Path 128",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 469,
+        "id": 129,
+        "name": "Path 129",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 470,
+        "id": 130,
+        "name": "Path 130",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 471,
+        "id": 131,
+        "name": "Path 131",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 472,
+        "id": 132,
+        "name": "Path 132",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 473,
+        "id": 133,
+        "name": "Path 133",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 474,
+        "id": 134,
+        "name": "Path 134",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 476,
+        "id": 135,
+        "name": "Path 135",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 477,
+        "id": 136,
+        "name": "Path 136",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 478,
+        "id": 137,
+        "name": "Path 137",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 479,
+        "id": 138,
+        "name": "Path 138",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 480,
+        "id": 139,
+        "name": "Path 139",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 481,
+        "id": 140,
+        "name": "Path 140",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 482,
+        "id": 141,
+        "name": "Path 141",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 483,
+        "id": 142,
+        "name": "Path 142",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 484,
+        "id": 143,
+        "name": "Path 143",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 485,
+        "id": 144,
+        "name": "Path 144",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 486,
+        "id": 145,
+        "name": "Path 145",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 487,
+        "id": 146,
+        "name": "Path 146",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 488,
+        "id": 147,
+        "name": "Path 147",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 489,
+        "id": 148,
+        "name": "Path 148",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 490,
+        "id": 149,
+        "name": "Path 149",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 491,
+        "id": 150,
+        "name": "Path 150",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 492,
+        "id": 151,
+        "name": "Path 151",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 493,
+        "id": 152,
+        "name": "Path 152",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 494,
+        "id": 153,
+        "name": "Path 153",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 495,
+        "id": 154,
+        "name": "Path 154",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 496,
+        "id": 155,
+        "name": "Path 155",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 497,
+        "id": 156,
+        "name": "Path 156",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 498,
+        "id": 157,
+        "name": "Path 157",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 499,
+        "id": 158,
+        "name": "Path 158",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 500,
+        "id": 159,
+        "name": "Path 159",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 501,
+        "id": 160,
+        "name": "Path 160",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 502,
+        "id": 161,
+        "name": "Path 161",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 503,
+        "id": 162,
+        "name": "Path 162",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 504,
+        "id": 163,
+        "name": "Path 163",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 505,
+        "id": 164,
+        "name": "Path 164",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 506,
+        "id": 165,
+        "name": "Path 165",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 507,
+        "id": 166,
+        "name": "Path 166",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 508,
+        "id": 167,
+        "name": "Path 167",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 509,
+        "id": 168,
+        "name": "Path 168",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 516,
+        "id": 169,
+        "name": "Path 169",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 526,
+        "id": 170,
+        "name": "Path 170",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 527,
+        "id": 171,
+        "name": "Path 171",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 533,
+        "id": 172,
+        "name": "Path 172",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 550,
+        "id": 173,
+        "name": "Path 173",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 560,
+        "id": 174,
+        "name": "Path 174",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 561,
+        "id": 175,
+        "name": "Path 175",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 594,
+        "id": 176,
+        "name": "Path 176",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 595,
+        "id": 177,
+        "name": "Path 177",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 601,
+        "id": 178,
+        "name": "Path 178",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 628,
+        "id": 179,
+        "name": "Path 179",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 629,
+        "id": 180,
+        "name": "Path 180",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 635,
+        "id": 181,
+        "name": "Path 181",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 651,
+        "id": 182,
+        "name": "Path 182",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 652,
+        "id": 183,
+        "name": "Path 183",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 653,
+        "id": 184,
+        "name": "Path 184",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 654,
+        "id": 185,
+        "name": "Path 185",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 655,
+        "id": 186,
+        "name": "Path 186",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 656,
+        "id": 187,
+        "name": "Path 187",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 657,
+        "id": 188,
+        "name": "Path 188",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 658,
+        "id": 189,
+        "name": "Path 189",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 659,
+        "id": 190,
+        "name": "Path 190",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 660,
+        "id": 191,
+        "name": "Path 191",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 661,
+        "id": 192,
+        "name": "Path 192",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 662,
+        "id": 193,
+        "name": "Path 193",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 663,
+        "id": 194,
+        "name": "Path 194",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 664,
+        "id": 195,
+        "name": "Path 195",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 665,
+        "id": 196,
+        "name": "Path 196",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 666,
+        "id": 197,
+        "name": "Path 197",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 667,
+        "id": 198,
+        "name": "Path 198",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 668,
+        "id": 199,
+        "name": "Path 199",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 669,
+        "id": 200,
+        "name": "Path 200",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 670,
+        "id": 201,
+        "name": "Path 201",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 671,
+        "id": 202,
+        "name": "Path 202",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 672,
+        "id": 203,
+        "name": "Path 203",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 673,
+        "id": 204,
+        "name": "Path 204",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 674,
+        "id": 205,
+        "name": "Path 205",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 696,
+        "id": 206,
+        "name": "Path 206",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 697,
+        "id": 207,
+        "name": "Path 207",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 730,
+        "id": 208,
+        "name": "Path 208",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 731,
+        "id": 209,
+        "name": "Path 209",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 764,
+        "id": 210,
+        "name": "Path 210",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 765,
+        "id": 211,
+        "name": "Path 211",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 798,
+        "id": 212,
+        "name": "Path 212",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 799,
+        "id": 213,
+        "name": "Path 213",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 832,
+        "id": 214,
+        "name": "Path 214",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 833,
+        "id": 215,
+        "name": "Path 215",
+        "slots": 0
+      },
+      {
+        "k": "Path",
+        "p": 867,
+        "id": 216,
+        "name": "Path 216",
+        "slots": 0
+      }
+    ]
+  },
+  "config": {
+    "people": 400,
+    "duration": 300,
+    "opening": 18,
+    "rush": 60,
+    "wide": 35,
+    "main": 93,
+    "stage": 45,
+    "limit": 3
+  },
+  "seed": 42,
+  "time": 180,
+  "costs": {
+    "budget": 12,
+    "staff": 4,
+    "barrier": 1,
+    "path": 1
+  },
+  "priority": "finish"
+}
